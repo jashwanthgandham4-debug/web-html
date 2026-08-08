@@ -126,7 +126,7 @@ footer{
 </style>  </head>  
 <body>  <header>  
 <nav>  
-<h2>Alpha Tech</h2>  <ul>  
+<h2>sri sarada Tech</h2>  <ul>  
 <li><a href="#">Home</a></li>  
 <li><a href="#">About</a></li>  
 <li><a href="#">Services</a></li>  
@@ -163,4 +163,5 @@ deliver innovative technology that helps businesses grow.
 </section>  <footer>  
 <p>© 2026 sri sarada Tech Company. All Rights Reserved.</p>  
 </footer>  </body>  
-</html> 
+</html>  
+  
